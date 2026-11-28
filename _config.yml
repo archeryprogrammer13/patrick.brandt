@@ -1,0 +1,43 @@
+title: "Patrick's Projects"
+description: "3D Art, Sci-fi Worldbuilding, Etc."
+url: "https://csswitch.github.io"
+baseurl: ""
+author:
+  name: "Patrick Brandt"
+  email: "greenopalgecko@gmail.com"
+  artstation: "patrickbrandtspaceship"
+  youtube: "@patrickbrandtspaceship"
+  substack: "patrickbrandtspaceship"
+  
+galaxy:
+  nebula: "green"
+  stars: "normal"
+  shooting_stars: false
+  constellation_nav: true
+  comet_progress: true
+
+markdown: kramdown
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
+timezone: AEST
+paginate: 6
+paginate_path: "/page:num/"
+
+plugins:
+  - jekyll-paginate
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
