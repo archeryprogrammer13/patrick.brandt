@@ -27,6 +27,6 @@ After many years of development, Cirrus settled on a design that could get close
 
 The design, given the name K-84 StarRunner, was put into limited production in 1070, with a total of 100 ships being produced. Only 2 or 3 of these ships still exist, the most well-preserved by far being K84-10, which was given to Phithron Stellarius and taken by him on the first expedition to the rogue planet Hlogri. When the expedition was destroyed, Stellarius travelled 1023 lightyears to the nearest inhabited system, Magniss, in less than 24 onboard hours: a journey that would have been completely impossible in any other non-warp-capable craft. 
 
-K84-10 currently resides in the Imperial Museum on Plend. It was last flown at the Enopian Aerospace Festival in 2807.
+K84-10 currently resides in the Imperial Museum on Plend. It was last flown at the Enopian Aerospace Festival in 2807 ER.
 
 ![](/assets/Pictures/K84/K84StarRunner6.png)
