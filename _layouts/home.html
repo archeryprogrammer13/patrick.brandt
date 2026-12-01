@@ -7,7 +7,7 @@ layout: default
   <!-- Hero -->
   <section class="galaxy-hero">
     <div class="galaxy-hero__coordinates">
-      ✦ RA 16h 41m · Dec −45° 59′ · Milky Way
+      ✦ Lasothen · Fethoa System · Glistening Road
     </div>
     <h1 class="galaxy-hero__title">{{ site.title }}</h1>
     {% if site.description %}
@@ -55,7 +55,7 @@ layout: default
       <a href="{{ post.url | relative_url }}" class="post-star">
         {% if post.tags.first %}<span class="post-star__type">{{ post.tags.first }}</span>{% endif %}
         <h2 class="post-star__title">{{ post.title }}</h2>
-        <p class="post-star__excerpt">{{ post.excerpt | strip_html | truncate: 130 }}</p>
+        <img src={{ post.image }}>
         <div class="post-star__meta">
           <span>{{ post.date | date: "%Y-%m-%d" }}</span>
           <span>{{ post.content | number_of_words | divided_by: 200 | plus: 1 }}m read</span>
