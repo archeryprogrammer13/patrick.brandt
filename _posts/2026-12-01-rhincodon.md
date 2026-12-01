@@ -13,7 +13,7 @@ Like the K-84 StarRunner, the Rhincodon MkIII began as a simple modelling exerci
 ![](/assets/Pictures/Rhincodon2.png)
 ![](/assets/Pictures/Rhincodon3.png)
 
-The front of the ship looked a lot like the mouth of a whale shark, so I named the shipl after the whale shark's scientific name: Rhincodon. The MkIII came from the three design iterations I went through when designing the shape of the bridge.
+The front of the ship looked a lot like the mouth of a whale shark, so I named the ship after the whale shark's scientific name: Rhincodon. The MkIII came from the three design iterations I went through when designing the shape of the bridge.
 
 The landing gear of this ship became a particular point of interest for me; the rear landing gear was easily the best I'd ever designed, but the front landing gear really wasn't cutting it. I really liked the fairings for it, though.
 
