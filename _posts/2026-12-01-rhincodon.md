@@ -23,7 +23,7 @@ Then I realised I could fit one of the rear landing gears in that space, and it 
 
 ![](/assets/Pictures/Rhincodon3landing.gif)
 
-As I finished the project and put together some proper renders for it, it became clear that I had set myself a new benchmark in spaceship design, just like I had with the K-84 a year and a half prior. And this time, it finally felt like it was good enough.
+As I finished the project and put together some proper renders for it, it became clear that I had set myself a new benchmark in spaceship design, just like I had with the K-84 a year and a half prior. And this time, it finally felt like more than just a rough draft.
 
 ![](/assets/Pictures/Rhincodonfinal1.jpg)
 ![](/assets/Pictures/Rhincodonfinal2.jpg)
